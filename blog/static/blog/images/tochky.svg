@@ -1,0 +1,6 @@
+<svg width="49" height="17" viewBox="0 0 49 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="16" height="16" rx="8" transform="matrix(1 0 0 -1 0.5 16.5)" stroke="#282828" stroke-linejoin="bevel"/>
+<ellipse cx="3" cy="3" rx="3" ry="3" transform="matrix(1 0 0 -1 5.5 11.5)" fill="#282828"/>
+<circle cx="3" cy="3" r="3" transform="matrix(1 0 0 -1 26.5 11.5)" fill="#D0D5DD"/>
+<circle cx="3" cy="3" r="3" transform="matrix(1 0 0 -1 42.5 11.5)" fill="#D0D5DD"/>
+</svg>

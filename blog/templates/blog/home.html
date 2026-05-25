@@ -1,0 +1,155 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <link rel="stylesheet" href="{% static 'blog/style.css' %}">
+<link rel="stylesheet" href="{% static 'blog/media.css' %}">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header__items">
+
+      <img src="{% static 'blog/images/logo.svg' %}" alt="logo">
+
+      <div class="nav">
+        <a href="">Home</a>
+        <a href="">Shop</a>
+
+        <select>
+          <option>Product</option>
+          <option>Product</option>
+          <option>Product</option>
+        </select>
+
+        <a href="">Pages</a>
+      </div>
+
+      <div class="icons">
+        <img class="fake" src="{% static 'blog/images/lupa.svg' %}" alt="">
+        <img class="fake" src="{% static 'blog/images/profil.svg' %}" alt="">
+        <img class="fake" src="{% static 'blog/images/like.svg' %}" alt="">
+        <img src="{% static 'blog/images/l2.svg' %}" alt="">
+        <img class="rovno2" src="{% static 'blog/images/rovno.svg' %}" alt="">
+      </div>
+
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <div class="section">
+    <div class="left">
+      <img src="{% static 'blog/images/mansumka.svg' %}" alt="">
+    </div>
+
+    <div class="right">
+      <h2>IKIGAI</h2>
+      <h1>Leather bags <br>worth hugging.</h1>
+      <p>Keep your everyday style chic and on-trend with our selection.</p>
+      <button>See Collection</button>
+    </div>
+  </div>
+
+  <!-- LOGOS -->
+  <div class="header2">
+    <div class="header2__items">
+
+      <img class="rows" src="{% static 'blog/images/rowleft.svg' %}" alt="">
+
+      <div class="logor">
+        <div class="logo logo1">
+          <img src="{% static 'blog/images/nike.svg' %}" alt="">
+          <img src="{% static 'blog/images/hush.svg' %}" alt="">
+        </div>
+
+        <div class="logo logo2">
+          <img src="{% static 'blog/images/puma.svg' %}" alt="">
+          <img src="{% static 'blog/images/shoei.svg' %}" alt="">
+        </div>
+
+        <div class="logo logo3">
+          <img src="{% static 'blog/images/marc.svg' %}" alt="">
+          <img src="{% static 'blog/images/suprame.svg' %}" alt="">
+        </div>
+      </div>
+
+      <img class="rows" src="{% static 'blog/images/rowright.svg' %}" alt="">
+
+    </div>
+
+    <img class="rowright" src="{% static 'blog/images/tochky.svg' %}" alt="">
+  </div>
+
+  <!-- CARDS -->
+  <div class="section2">
+    <div class="section2__items">
+
+      <div class="card">
+        <img src="{% static 'blog/images/bejeviy.svg' %}" alt="">
+        <p>Featured</p>
+        <h1>Nairo Series®</h1>
+      </div>
+
+      <div class="card">
+        <img src="{% static 'blog/images/blue.svg' %}" alt="">
+        <p>New</p>
+        <h1>Kensho Series®</h1>
+      </div>
+
+      <div class="card">
+        <img src="{% static 'blog/images/brown.svg' %}" alt="">
+        <p>Handmade</p>
+        <h1>Atarashi Series®</h1>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- DISCOUNT -->
+  <div class="section3">
+    <div class="section3__items">
+
+      <div class="left">
+        <img src="{% static 'blog/images/portfel.svg' %}" alt="">
+      </div>
+
+      <div class="right">
+        <h2>EXCLUSIVE</h2>
+        <h1>50% OFF</h1>
+        <p>Discount offer for limited time only.</p>
+        <h3>05d : 11h : 23m : 02s</h3>
+        <button>Shop Now</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- NEWSLETTER -->
+  <div class="section4">
+    <h1>Join our newsletter</h1>
+    <p>Get updates and discounts.</p>
+
+    <input type="email" placeholder="Email address">
+    <button>Signup</button>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="section6">
+    <img src="{% static 'blog/images/logo.svg' %}" alt="">
+
+    <p>Worldwide shopping experience.</p>
+
+  </div>
+
+</div>
+
+</body>
+</html>

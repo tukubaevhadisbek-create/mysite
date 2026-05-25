@@ -1,0 +1,187 @@
+/* HIDE ELEMENTS */
+.rovno2 {
+  display: none;
+}
+
+.rowright {
+  display: none;
+}
+
+.button {
+  display: none;
+}
+
+.select2 {
+  display: none;
+}
+
+.insta {
+  display: none;
+}
+
+/* ================= HEADER ================= */
+
+@media (max-width: 685px) {
+  .nav {
+    display: none;
+  }
+
+  .icons .fake {
+    display: none;
+  }
+
+  .rovno2 {
+    display: block;
+  }
+}
+
+/* ================= HERO ================= */
+
+@media (max-width: 1040px) {
+  .section {
+    flex-direction: column;
+  }
+
+  .section3__items {
+    flex-direction: column;
+    gap: 36px;
+  }
+
+  .header2__items {
+    display: block;
+  }
+
+  .logor {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .section2__items {
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+/* ================= TEXT SIZE ================= */
+
+@media (max-width: 500px) {
+  .section .right h2 {
+    font-size: 14px;
+  }
+
+  .section .right h1 {
+    font-size: 28px;
+  }
+
+  .section .right p {
+    font-size: 16px;
+  }
+
+  .section3__items .right h2 {
+    font-size: 14px;
+  }
+
+  .section3__items .right h1 {
+    font-size: 28px;
+  }
+
+  .section3__items .right p {
+    font-size: 16px;
+  }
+
+  .section3__items .right h3 {
+    font-size: 24px;
+  }
+
+  .section3__items .left {
+    max-width: 375px;
+    max-height: 329px;
+  }
+}
+
+/* ================= SECTION 4 ================= */
+
+@media (max-width: 700px) {
+  .section4__items .inputlogo {
+    flex-direction: column;
+    padding: 90px 0;
+  }
+
+  .section4__items button {
+    display: none;
+  }
+
+  .button {
+    display: block;
+  }
+
+  .button button {
+    display: block;
+    background-color: #282828;
+    width: 131px;
+    height: 40px;
+    border-radius: 20px;
+    color: white;
+  }
+}
+
+/* ================= FOOTER ================= */
+
+@media (max-width: 850px) {
+  .section6__items {
+    flex-direction: column;
+  }
+
+  .section6__items p,
+  .section6__items h1 {
+    display: none;
+  }
+
+  .jj {
+    display: none;
+  }
+
+  .select2 {
+    display: block;
+  }
+
+  .section6__items .right {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .h1 {
+    border-bottom: 1px solid black;
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+/* ================= SECTION 7 ================= */
+
+@media (max-width: 850px) {
+  .section7__items {
+    flex-direction: column-reverse;
+    justify-content: center;
+  }
+
+  .insta {
+    display: block;
+    padding: 16px 0;
+  }
+}
+
+/* ================= ROW BUTTON ================= */
+
+@media (max-width: 520px) {
+  .rows {
+    display: none;
+  }
+
+  .rowright {
+    display: flex;
+    justify-content: center;
+    padding: 32px 0;
+  }
+}

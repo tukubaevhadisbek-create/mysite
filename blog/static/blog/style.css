@@ -1,0 +1,237 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* HEADER */
+.header__items {
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav a {
+    color: black;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+}
+
+select {
+    border: none;
+    outline: none;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* ICONS */
+.icons {
+    display: flex;
+    gap: 20px;
+}
+
+/* HERO SECTION */
+.section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 82px;
+}
+
+.section .right h2 {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.section .right h1 {
+    font-weight: 600;
+    font-size: 54px;
+    margin: 8px 0;
+}
+
+.section .right p {
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.section .right button {
+    margin-top: 28px;
+    border: none;
+    background: none;
+    font-size: 18px;
+    border-bottom: 1px solid #282828;
+}
+
+.section .right button:hover {
+    font-size: 20px;
+}
+
+/* HEADER2 LOGOS */
+.header2__items {
+    border: 1px solid #D0D5DD;
+    margin-top: 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 52px;
+}
+
+.logor {
+    display: flex;
+    gap: 16px;
+}
+
+.logo {
+    display: flex;
+    gap: 48px;
+}
+
+/* SECTION2 CARDS */
+.section2__items {
+    margin-top: 52px;
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.section2__items .card {
+    max-width: 424px;
+    text-align: center;
+}
+
+.section2__items .card p {
+    color: #5F6980;
+    font-size: 16px;
+}
+
+.section2__items .card h1 {
+    font-size: 20px;
+}
+
+/* SECTION3 */
+.section3__items {
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.section3__items .right h1 {
+    font-size: 54px;
+    margin: 8px 0;
+}
+
+.section3__items .right h3 {
+    font-size: 34px;
+    margin: 24px 0;
+}
+
+.section3__items .right button {
+    background: black;
+    color: white;
+    border: none;
+    width: 134px;
+    height: 52px;
+}
+
+.section3__items .right button:hover {
+    background: white;
+    color: black;
+    border: 1px solid black;
+}
+
+/* SECTION4 */
+.section4__items {
+    border: 1px solid black;
+    border-radius: 12px;
+    padding: 52px 0;
+    margin-top: 150px;
+    text-align: center;
+}
+
+.inputlogo {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.email {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #D0D5DD;
+}
+
+input {
+    border: none;
+    outline: none;
+}
+
+/* SECTION5 */
+.section5 {
+    background: url("../images/arka.svg") no-repeat center;
+    background-size: cover;
+    height: 494px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    color: white;
+}
+
+.section5 button {
+    background: none;
+    border: none;
+    border-bottom: 1px solid white;
+    color: white;
+}
+
+/* SECTION6 FOOTER */
+.section6__items {
+    padding: 72px 0;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.section6__items .left h2 {
+    color: #475467;
+    font-size: 16px;
+}
+
+.section6__items .right {
+    display: flex;
+    gap: 120px;
+}
+
+/* SECTION7 */
+.section7__items {
+    border-top: 1px solid black;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    padding: 24px 52px;
+}
+
+.section7__items p {
+    font-size: 14px;
+    color: #5F6980;
+}
